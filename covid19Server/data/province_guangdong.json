@@ -1,0 +1,216 @@
+{
+    "codeid": 10000,
+    "message": "操作成功!",
+    "retdata": {
+        "confirm": "2766",
+        "died": "8",
+        "heal": "2683",
+        "relativeTime": "1625587200",
+        "asymptomatic": "451",
+        "nativeRelative": "0",
+        "curConfirm": "75",
+        "overseasInputRelative": "2",
+        "xArea": "广东",
+        "subList": [
+            {
+                "city": "肇庆",
+                "confirm": "19",
+                "died": "1",
+                "heal": "18",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "珠海",
+                "confirm": "98",
+                "died": "1",
+                "heal": "97",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "河源",
+                "confirm": "5",
+                "died": "0",
+                "heal": "5",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "佛山",
+                "confirm": "101",
+                "died": "0",
+                "heal": "96",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "5"
+            },
+            {
+                "city": "清远",
+                "confirm": "12",
+                "died": "0",
+                "heal": "12",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "汕尾",
+                "confirm": "6",
+                "died": "0",
+                "heal": "6",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "茂名",
+                "confirm": "14",
+                "died": "0",
+                "heal": "14",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "阳江",
+                "confirm": "14",
+                "died": "0",
+                "heal": "14",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "湛江",
+                "confirm": "23",
+                "died": "0",
+                "heal": "23",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "中山",
+                "confirm": "67",
+                "died": "0",
+                "heal": "67",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "惠州",
+                "confirm": "62",
+                "died": "0",
+                "heal": "62",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "揭阳",
+                "confirm": "10",
+                "died": "0",
+                "heal": "10",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "梅州",
+                "confirm": "16",
+                "died": "0",
+                "heal": "16",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "深圳",
+                "confirm": "431",
+                "died": "3",
+                "heal": "424",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "4"
+            },
+            {
+                "city": "汕头",
+                "confirm": "25",
+                "died": "0",
+                "heal": "25",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "江门",
+                "confirm": "23",
+                "died": "0",
+                "heal": "23",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "韶关",
+                "confirm": "10",
+                "died": "1",
+                "heal": "9",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "东莞",
+                "confirm": "102",
+                "died": "1",
+                "heal": "98",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "3"
+            },
+            {
+                "city": "广州",
+                "confirm": "523",
+                "died": "1",
+                "heal": "522",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "潮州",
+                "confirm": "5",
+                "died": "0",
+                "heal": "5",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "境外输入",
+                "confirm": "1200",
+                "died": "0",
+                "heal": "1074",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "126"
+            },
+            {
+                "city": "待确认",
+                "confirm": "",
+                "died": "",
+                "heal": "63",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            }
+        ]
+    },
+    "curtime": 1625743323
+}

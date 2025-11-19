@@ -1,0 +1,135 @@
+{
+    "codeid": 10000,
+    "message": "操作成功!",
+    "retdata": {
+        "confirm": "394",
+        "died": "1",
+        "heal": "392",
+        "relativeTime": "1625587200",
+        "asymptomatic": "0",
+        "nativeRelative": "0",
+        "curConfirm": "1",
+        "overseasInputRelative": "0",
+        "xArea": "内蒙古",
+        "subList": [
+            {
+                "city": "锡林郭勒盟",
+                "confirm": "9",
+                "died": "0",
+                "heal": "9",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "包头",
+                "confirm": "11",
+                "died": "0",
+                "heal": "11",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "呼伦贝尔",
+                "confirm": "37",
+                "died": "0",
+                "heal": "37",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "呼和浩特",
+                "confirm": "7",
+                "died": "0",
+                "heal": "7",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "兴安盟",
+                "confirm": "1",
+                "died": "0",
+                "heal": "1",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "巴彦淖尔",
+                "confirm": "8",
+                "died": "1",
+                "heal": "7",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "赤峰",
+                "confirm": "9",
+                "died": "0",
+                "heal": "9",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "通辽",
+                "confirm": "7",
+                "died": "0",
+                "heal": "7",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "鄂尔多斯",
+                "confirm": "11",
+                "died": "0",
+                "heal": "11",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "乌兰察布",
+                "confirm": "3",
+                "died": "0",
+                "heal": "3",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "乌海",
+                "confirm": "2",
+                "died": "0",
+                "heal": "2",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "阿拉善盟",
+                "confirm": "0",
+                "died": "0",
+                "heal": "0",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "0"
+            },
+            {
+                "city": "境外输入",
+                "confirm": "289",
+                "died": "0",
+                "heal": "288",
+                "asymptomatic": "0",
+                "nativeRelative": "0",
+                "curConfirm": "1"
+            }
+        ]
+    },
+    "curtime": 1625743349
+}

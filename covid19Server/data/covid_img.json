@@ -1,0 +1,25 @@
+{
+    "status": 200,
+    "result": [
+        {
+            "image": "https://img1.dxycdn.com/2020/0220/014/3397684583507458039-135.png",
+            "title": "新增疑似/新增确诊"
+        },
+        {
+            "image": "https://img1.dxycdn.com/2020/0220/697/3397684611424536901-135.png",
+            "title": "现存确诊/现存疑似"
+        },
+        {
+            "image": "https://img1.dxycdn.com/2020/0220/861/3397684624309439853-135.png",
+            "title": "死亡/治愈"
+        },
+        {
+            "image": "https://img1.dxycdn.com/2020/0220/168/3397686703073768694-135.png",
+            "title": "病死率"
+        },
+        {
+            "image": "https://img1.dxycdn.com/2020/0220/709/3397686724548816431-135.png",
+            "title": "治愈率"
+        }
+    ]
+}
